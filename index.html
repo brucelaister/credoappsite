@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BCAS apps: making life easier!</title>
+<meta name="claude:search" content="A bright website for Credo Apps with the slogan making life easier. It introduces each app: business planning, budgeting, Gravity log and Answered prayers, plus a novels website and contact buttons.">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);--bg:#fff;--soft:#f2f9fd;--ink:#1d2730;--blue:#4a9fd5;--orange:#e8a04a;--coral:#ce2029;--green:#8cbb5a}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#14202a;--soft:#1b2a36;--ink:#f3f8fb}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#14202a;--soft:#1b2a36;--ink:#f3f8fb}
+*{box-sizing:inherit;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 1.08rem/1.6 Nunito,system-ui,sans-serif}
+.w{max-width:960px;margin:auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;align-items:center;padding-top:18px;padding-bottom:18px;font-weight:900}
+a{color:inherit}
+.btn{display:inline-flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;width:140px;height:140px;padding:4px;line-height:1.25;font-size:1.15rem;background:var(--blue);color:#10202c;border-radius:50%;font-weight:900;text-decoration:none}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+header{background:var(--soft);overflow:hidden;position:relative;padding:32px 0 48px}
+header .w{position:relative;z-index:1}
+h1{font-size:clamp(2.8rem,10vw,5.6rem);line-height:1.02;font-weight:900;max-width:9ch}
+header p{max-width:34ch;margin:12px 0 4px}
+.dot{position:absolute;border-radius:50%}
+h2{font-size:2rem;font-weight:900;margin:56px 0 20px}
+.grid{display:flex;flex-direction:column;gap:18px}
+.grid article{width:14.6rem;max-width:94%;padding:20px 14px;align-self:flex-start}
+.grid a{white-space:nowrap}
+.grid article:nth-child(even){align-self:flex-end;text-align:right;border-radius:32px 32px 6px 32px}
+article{color:#10202c;padding:28px;border-radius:32px 32px 32px 6px}
+article h3{font-size:1.5rem;font-weight:900;margin-bottom:8px}
+.end .btn{display:inline-block;width:auto;height:auto;padding:12px 24px;border-radius:40px;font-size:1.08rem}
+.end{text-align:center;padding-top:0;padding-bottom:8px}
+.end h2{margin:12px 0 4px}
+.end p{margin-bottom:8px}
+footer{border-top:6px solid;border-image:linear-gradient(90deg,var(--blue) 25%,var(--orange) 0 50%,var(--coral) 0 75%,var(--green) 0) 1;padding:20px;text-align:center}
+[style*="var(--coral)"]{color:#fff!important}
+body{overflow-x:hidden}
+.grid article{transition:transform .7s cubic-bezier(.3,1.4,.5,1),opacity .5s}
+.grid article.wait{opacity:0;transform:translateX(-70%)}
+.grid article.wait:nth-child(even){transform:translateX(70%)}
+@media(prefers-reduced-motion:reduce){.grid article{transition:none}.grid article.wait{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header>
+ <div class="dot" aria-hidden="true" style="width:240px;height:240px;background:var(--orange);right:-60px;top:-70px"></div>
+ <div class="dot" aria-hidden="true" style="width:120px;height:120px;background:var(--green);right:18%;bottom:-50px"></div>
+ <div class="w">
+  <h1>Making life easier!</h1>
+  <p>Friendly apps made to make your life easier and happier.</p>
+  <div style="display:flex;justify-content:space-between;max-width:460px;align-items:flex-start"><a class="btn" style="margin-top:70px" href="#apps">Available<br>now</a><a class="btn" style="background:var(--coral)" href="#soon">Coming<br>soon</a></div>
+ </div>
+</header>
+<main class="w">
+ <h2 id="apps" style="text-align:center">Available now</h2>
+ <div class="grid">
+  <article style="background:var(--blue)"><h3>Planning for your business</h3><p>Description coming soon.</p><p><a href="https://planning.credoapps.co.za">planning.credoapps.co.za</a></p></article>
+  <article style="background:var(--orange)"><h3>Let’s budget</h3><p>Description coming soon.</p><p><a href="https://budget.credoapps.co.za">budget.credoapps.co.za</a></p></article>
+  <article style="background:var(--coral)"><h3>Gravity log</h3><p>Description coming soon.</p><p><a href="https://gravitylog.credoapps.co.za">gravitylog.credoapps.co.za</a></p></article>
+  <article style="background:var(--green)"><h3>Answered prayers</h3><p>Description coming soon.</p><p><a href="https://prayer.credoapps.co.za">prayer.credoapps.co.za</a></p></article>
+ </div>
+ <h2 id="soon" style="text-align:center">Coming soon</h2>
+ <div class="grid">
+  <article style="background:var(--orange)"><h3>Tax calculator</h3><p>Tax made a little easier. Pop in your figures for a quick, clear estimate of what you could owe.</p></article>
+ </div>
+ <section class="end" style="background:var(--soft);border-radius:32px;margin:32px 0;padding:16px 16px 28px">
+  <h2>Novels by Bruce</h2>
+  <p>A website about my novels.</p>
+  <a class="btn" style="background:var(--orange)" href="https://brucewrites.co.za">Visit brucewrites.co.za</a>
+ </section>
+ <section class="end">
+  <h2>Say hello</h2>
+  <p>Have a question or an idea that would make your day easier?</p>
+  <p><a class="btn" style="background:var(--green)" href="mailto:brucelaister@gmail.com">Email brucelaister@gmail.com</a></p>
+  <a class="btn" style="background:var(--coral)" href="tel:+27842948935">Call 084 294 8935</a>
+ </section>
+</main>
+<footer>© 2026 Credo Apps</footer>
+<script>
+if('IntersectionObserver' in window){const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('wait');o.unobserve(e.target)}}),{rootMargin:'0px 0px -60px 0px'});document.querySelectorAll('.grid article').forEach(a=>{a.classList.add('wait');o.observe(a)})}
+</script>
+</body>
+</html>
